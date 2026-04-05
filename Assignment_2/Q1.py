@@ -1,23 +1,34 @@
 def Quiz():
   print("Lets beign the quiz")
-  print("what is the first program you should begin your code journey with? ")
-  print("a)hello world \n b)Jay Ganesh \n c)hello python")
-  ans=input()
-  ans.lower()
-  if ans=="b":
-    print("Answer is correct")
-  else :
-    print("Answer is wrong")
-  print("next qyestion ")
-  print("Python is based on / run on ? ")
-  print("a)C \n b)C++ c)Console ")
-  ans=input()
-  ans.lower()
-  if ans=="c":
-    print("Answer is correct")
-  else :
-    print("Answer is wrong")
+  que={
+  
+    "What is the output of print(2 + 3 * 2)?": 
+         ["10", "12", "8", "7"],
 
+    "Which data type stores multiple values?": 
+        ["int", "list", "float", "string"],
+        
+    "How many times will this loop run? for i in range(3)": 
+        ["2", "3", "4", "Infinite"],
+    
+    "What will this print? x=5, if x>3": 
+        ["Yes", "No", "Error", "Nothing"],
+     
+    "What keyword we use to define a function in Python?": 
+      ["function", "def", "create", "func"],
+    }
+    
+  answer=["8","list","3","Yes","def"]
+  point=0
+  for i in que:
+    print(f" {i}")
+    print(f" {que[i]}")
+    ans=input("Ans : ")
+    for k in range(0,5):
+      if ans==answer[k]:
+        point=point+1 
+                  
+  print(f"{point}/5")
 def main():
   Quiz()
 if __name__=="__main__":

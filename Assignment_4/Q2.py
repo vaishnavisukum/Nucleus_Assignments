@@ -8,8 +8,7 @@ def smallest_element():
    ans1 =int(input())
    ans.append(ans1)
    min_num=ans[0]
-   for i in  ans:
-     
+   for i in  ans: 
      if i<min_num:
         min_num=i
      

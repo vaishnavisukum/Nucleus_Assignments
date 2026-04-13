@@ -5,7 +5,7 @@ from datetime import datetime
 
 def email_me():
   EMAIL_ADDRESS = "jadhavkusum2806@gmail.com"
-  EMAIL_PASSWORD = "csoaxnejudbbvklg"
+  EMAIL_PASSWORD = "app_password"
   TO_EMAIL = "jadhavkusum2806@gmail.com"
 
 
